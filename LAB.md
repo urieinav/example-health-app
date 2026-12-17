@@ -30,8 +30,12 @@ comfortable copying commands into a terminal helps.
 
 ### Option B: Your own computer
 
-1. Install [Node.js](https://nodejs.org) (the LTS version) and [Git](https://git-scm.com).
-2. Clone this repository and open a terminal in its folder.
+1. Install [Git](https://git-scm.com), then clone this repository and open a terminal in its folder.
+2. Run `node --version`. If the command isn't found or reports a version below 22.12, install the
+   LTS version from [nodejs.org](https://nodejs.org). If you already have the Copilot app or CLI,
+   you can ask it instead: "Help me install Node.js LTS and verify that `node` and `npm` work."
+   After installing Node.js, open a fresh terminal in the repository and run `node --version` and
+   `npm --version`.
 3. Run `npm run setup`. It installs dependencies and the Copilot CLI, then walks you through signing in.
 
 ### Try the app

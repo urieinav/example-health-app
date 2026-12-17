@@ -21,6 +21,11 @@ with [LAB.md](LAB.md).
 **Prerequisites:** [Node.js](https://nodejs.org) 22.12 or newer (24+ recommended) and a GitHub account
 with a [Copilot](https://github.com/features/copilot) license.
 
+If `node --version` isn't found or reports a version below 22.12, download the LTS installer from
+[nodejs.org](https://nodejs.org). If you already have the Copilot app or CLI, you can ask it instead:
+"Help me install Node.js LTS and verify that `node` and `npm` work." After installing Node.js, open a
+fresh terminal and run `node --version` and `npm --version` before continuing.
+
 ```bash
 npm run setup   # installs dependencies, installs the Copilot CLI if needed, and helps you sign in
 npm run dev     # starts the app at http://localhost:3000
